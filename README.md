@@ -1,5 +1,9 @@
 # X-Ray Fracture Detection using YOLOv11
 
+## Live Demo
+
+[Open the live X-Ray Fracture Detection app](https://xray-fracture-detection-yolov11.streamlit.app/)
+
 This project fine-tunes a YOLOv11 model to detect fractures in X-ray images. The deployed Streamlit application lets users upload an X-ray image, run inference, and view annotated detection results with confidence scores.
 
 ## Features
